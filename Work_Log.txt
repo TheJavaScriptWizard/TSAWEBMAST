@@ -1,0 +1,51 @@
+SATELLITE BEACH RESOURCE HUB - DEVELOPMENT WORK LOG
+=====================================================
+
+Project Start Date: December 1, 2025
+Final Review Date: January 23, 2026
+
+Date          | Time Span      | Description of Activity
+--------------------------------------------------------------------------------
+12/01/2025    | 16:00 - 18:00  | Brainstormed project scope and resource types. 
+              |                | Drafted mission statement for community hub.
+--------------------------------------------------------------------------------
+12/04/2025    | 15:30 - 18:30  | Detailed requirements gathering for local orgs.
+              |                | Created initial sitemap and wireframes.
+--------------------------------------------------------------------------------
+12/09/2025    | 16:00 - 20:00  | Designed PostgreSQL database schema.
+              |                | Drafted UI design system: "Ocean/Dune" theme.
+--------------------------------------------------------------------------------
+12/15/2025    | 14:00 - 17:00  | Initialized project structure.
+              |                | Set up Vite for frontend and Go for backend.
+--------------------------------------------------------------------------------
+12/20/2025    | 16:00 - 20:00  | Implemented docker-compose environment.
+              |                | Set up PGX connection pool and Nginx proxy configs.
+--------------------------------------------------------------------------------
+12/28/2025    | 15:00 - 20:00  | Developed Go API handlers for Resource CRUD.
+              |                | Implemented repository pattern for DB access.
+--------------------------------------------------------------------------------
+01/05/2026    | 14:00 - 20:00  | Frontend development: Home page and Directory.
+              |                | Integrated Leaflet for resource location mapping.
+--------------------------------------------------------------------------------
+01/10/2026    | 16:00 - 20:00  | Implemented Full-Text Search using Postgres tsvector.
+              |                | Added category filtering to the backend API.
+--------------------------------------------------------------------------------
+01/12/2026    | 16:00 - 19:00  | BRANDING SHIFT: Migrated from "Aether Creek" to
+              |                | "Satellite Beach" globally across all code files.
+--------------------------------------------------------------------------------
+01/15/2026    | 15:00 - 20:00  | Developed Volunteer Matcher feature.
+              |                | Added Community Events component and API logic.
+--------------------------------------------------------------------------------
+01/18/2026    | 16:00 - 20:00  | UI Refinement: Applied Glassmorphism styling.
+              |                | Added framer-motion animations and micro-interactions.
+--------------------------------------------------------------------------------
+01/21/2026    | 15:30 - 18:30  | Debugging: Fixed Map marker coordinate offsets.
+              |                | Resolved backend container connectivity issues.
+--------------------------------------------------------------------------------
+01/22/2026    | 16:00 - 18:00  | Final project sanitization and formatting.
+              |                | Updated README and references for competition rules.
+--------------------------------------------------------------------------------
+01/23/2026    | 15:00 - 17:00  | Final testing on Docker Desktop.
+              |                | Fixed Vite API proxy rewrite bug and removed
+              |                | placeholder favicons from tab headers.
+--------------------------------------------------------------------------------

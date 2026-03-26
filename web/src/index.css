@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;700;800&display=swap');
+@import url('https://unpkg.com/leaflet@1.9.4/dist/leaflet.css');
+
+@import 'tailwindcss';
+@theme {
+  --color-ocean-900: #001f3f;
+  --color-ocean-800: #002b5e;
+  --color-ocean-700: #004080;
+  --color-ocean-500: #0077be;
+  --color-ocean-400: #5cb8ff;
+  --color-ocean-300: #80bfff;
+  --color-ocean-100: #e6f2ff;
+  
+  --color-dune-dark: #8c8266;
+  --color-dune-deep: #b3a98c;
+  --color-seafoam-green: #71eeb8;
+  --color-dune-light: #d9d3b8;
+  --color-dune-sand: #f0ead6;
+
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Montserrat', sans-serif;
+
+  --animate-fade-in-up: fadeInUp 0.5s ease-out forwards;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-pulse-slow: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+
+  @keyframes fadeInUp {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-ocean-900 text-ocean-300 font-sans antialiased selection:bg-ocean-500 selection:text-ocean-900;
+  }
+}
+
+@utility glass {
+  @apply bg-ocean-800/60 backdrop-blur-md border border-ocean-700/50 shadow-xl;
+}
+
+@utility glass-card {
+  @apply bg-ocean-800/60 backdrop-blur-md border shadow-xl rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-ocean-500/20 hover:border-ocean-500/30;
+}
+
+@utility text-glow {
+  text-shadow: 0 0 20px rgba(100, 255, 218, 0.5);
+}
+
+@utility heading-display {
+  @apply font-display font-bold tracking-tight text-ocean-100;
+}
+
+@utility gradient-text {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-ocean-500 to-ocean-300;
+}
+
+/* Leaflet specific overrides for dark theme embedding */
+.leaflet-container {
+  @apply !rounded-xl !border !border-ocean-700/50 !z-0;
+}
+.leaflet-popup-content-wrapper, .leaflet-popup-tip {
+  @apply !bg-ocean-800 !text-ocean-100 !border !border-ocean-700/50 !shadow-xl !shadow-black/50;
+}
